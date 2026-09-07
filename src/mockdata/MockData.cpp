@@ -15,14 +15,14 @@ const QString kArtistAzure = QStringLiteral("qrc:/assets/images/artist-azure-sky
 
 QVector<Track> buildTracks() {
     return {
-        {QStringLiteral("t1"), QStringLiteral("Midnight Dreams"), QStringLiteral("Luna Eclipse"), QStringLiteral("Lunar Phases"), 225000, kCoverRelease1},
-        {QStringLiteral("t2"), QStringLiteral("Ocean Breeze"), QStringLiteral("Azure Sky"), QStringLiteral("Horizon"), 242000, kCoverRelease2},
-        {QStringLiteral("t3"), QStringLiteral("Sunset Boulevard"), QStringLiteral("Azure Sky"), QStringLiteral("Horizon"), 208000, kCoverRelease2},
-        {QStringLiteral("t4"), QStringLiteral("Mountain Echo"), QStringLiteral("Luna Eclipse"), QStringLiteral("Lunar Phases"), 255000, kCoverRelease1},
-        {QStringLiteral("t5"), QStringLiteral("Neon Nights"), QStringLiteral("Pulse Riot"), QStringLiteral("Afterglow"), 192000, kCoverRelease3},
-        {QStringLiteral("t6"), QStringLiteral("Golden Hour"), QStringLiteral("Wildflower"), QStringLiteral("Bloom"), 230000, kCoverRelease4},
-        {QStringLiteral("t7"), QStringLiteral("Electric Skyline"), QStringLiteral("Pulse Riot"), QStringLiteral("Afterglow"), 270000, kCoverRelease3},
-        {QStringLiteral("t8"), QStringLiteral("Velvet Sky"), QStringLiteral("Wildflower"), QStringLiteral("Bloom"), 213000, kCoverRelease4},
+        {QStringLiteral("t1"), QStringLiteral("Grave"), QStringLiteral("Luna Eclipse"), QStringLiteral("Lunar Phases"), 225000, kCoverRelease1, QUrl("http://localhost:8080/stream/1nonly - Grave.mp3")},
+        {QStringLiteral("t2"), QStringLiteral("Ocean Breeze"), QStringLiteral("Azure Sky"), QStringLiteral("Horizon"), 242000, kCoverRelease2, QUrl("http://localhost:8080/stream/l039one-rezhim-plejjoff.mp3")},
+        {QStringLiteral("t3"), QStringLiteral("Sunset Boulevard"), QStringLiteral("Azure Sky"), QStringLiteral("Horizon"), 208000, kCoverRelease2, QUrl("http://localhost:8080/stream/lenivyjj-king-ne-dlja-menja.mp3")},
+        {QStringLiteral("t4"), QStringLiteral("Mountain Echo"), QStringLiteral("Luna Eclipse"), QStringLiteral("Lunar Phases"), 255000, kCoverRelease1, QUrl("http://localhost:8080/stream/triagrutrika-ak-47-tebe-ponravitsja.mp3")},
+        {QStringLiteral("t5"), QStringLiteral("Neon Nights"), QStringLiteral("Pulse Riot"), QStringLiteral("Afterglow"), 192000, kCoverRelease3, QUrl("http://localhost:8080/stream/velial-squad-feat.-meep-amp-brutto-desjatiletie.mp3")},
+        {QStringLiteral("t6"), QStringLiteral("Golden Hour"), QStringLiteral("Wildflower"), QStringLiteral("Bloom"), 230000, kCoverRelease4, QUrl("http://localhost:8080/stream/velial-squad-glubina.mp3")},
+        {QStringLiteral("t7"), QStringLiteral("Electric Skyline"), QStringLiteral("Pulse Riot"), QStringLiteral("Afterglow"), 270000, kCoverRelease3, QUrl("http://localhost:8080/stream/velial-squad-my-bolny.mp3")},
+        {QStringLiteral("t8"), QStringLiteral("Velvet Sky"), QStringLiteral("Wildflower"), QStringLiteral("Bloom"), 213000, kCoverRelease4, QUrl("http://localhost:8080/stream/velial-squad-warlocks.mp3")},
     };
 }
 

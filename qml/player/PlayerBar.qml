@@ -173,8 +173,9 @@ Rectangle {
                 }
 
                 MouseArea {
+                    id: volumeSlider
                     anchors.fill: parent
-                    onClicked: mouse => PlayerController.setVolume(mouse.x / width)
+                    onClicked: mouse => PlayerController.setVolume(mouse.x / volumeSlider.width)
                 }
             }
         }

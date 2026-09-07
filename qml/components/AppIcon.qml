@@ -36,7 +36,7 @@ Item {
         smooth: true
         sourceSize: Qt.size(Math.ceil(root.size * 2), Math.ceil(root.size * 2))
         source: root._svgText
-            ? "data:image/svg+xml;base64," + Qt.btoa(root._svgText.replace(/currentColor/g, root.color.toString()))
+            ? "data:image/svg+xml;utf8," + encodeURIComponent(root._svgText.replace(/currentColor/g, root.color.toString()))
             : ""
     }
 }

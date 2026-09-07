@@ -1,11 +1,12 @@
 #pragma once
 
 #include <QObject>
-#include <QTimer>
 #include <QVector>
 #include <qqmlintegration.h>
 #include <QQmlEngine>
 #include <QJSEngine>
+#include <QMediaPlayer>
+#include <QAudioOutput>
 #include "../types/Track.h"
 
 // Global playback surface. QML talks only to this interface; a real backend
@@ -54,7 +55,7 @@ public:
     bool shuffle() const { return m_shuffle; }
     RepeatMode repeatMode() const { return m_repeatMode; }
     qreal volume() const { return m_volume; }
-    void setVolume(qreal v);
+    Q_INVOKABLE void setVolume(qreal v);
     bool isLiked() const { return m_isLiked; }
     QString currentTrackId() const { return m_current.id; }
 
@@ -89,7 +90,8 @@ private:
     void advance(bool wrapIfNeeded);
     void setCurrentIndex(int index, bool resetPosition);
 
-    QTimer m_timer;
+    QMediaPlayer* m_player;
+    QAudioOutput* m_audioOutput;
     QVector<Track> m_queue;
     QVector<int> m_shuffleOrder;
     int m_currentIndex = -1;
